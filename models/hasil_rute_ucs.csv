@@ -1,0 +1,31 @@
+Asal,Status,Tujuan,Jarak (km),Waktu (menit),Biaya UCS,Ruas tinggi,Rute
+Kel. Sambuli,Waspada,Pelabuhan Nusantara,6.8,13.6,7.42,1,Kel. Sambuli > Kel. Tobimeita > Jembatan Teluk Kendari > Pelabuhan Nusantara
+Kel. Sambuli,Siaga,Kantor Wali Kota Kendari,13.4,26.8,13.4,0,Kel. Sambuli > Jl. Poros Anduonohu > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Kel. Sambuli,Awas,Kantor Wali Kota Kendari,13.4,26.8,13.4,0,Kel. Sambuli > Jl. Poros Anduonohu > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Kel. Tobimeita,Waspada,Pelabuhan Nusantara,3.7,7.4,3.7,0,Kel. Tobimeita > Jembatan Teluk Kendari > Pelabuhan Nusantara
+Kel. Tobimeita,Siaga,Pelabuhan Nusantara,3.7,7.4,3.7,0,Kel. Tobimeita > Jembatan Teluk Kendari > Pelabuhan Nusantara
+Kel. Tobimeita,Awas,Pelabuhan Nusantara,3.7,7.4,9.2,0,Kel. Tobimeita > Jembatan Teluk Kendari > Pelabuhan Nusantara
+Jembatan Teluk Kendari,Waspada,Pelabuhan Nusantara,1.5,3.0,1.5,0,Jembatan Teluk Kendari > Pelabuhan Nusantara
+Jembatan Teluk Kendari,Siaga,Pelabuhan Nusantara,1.5,3.0,1.5,0,Jembatan Teluk Kendari > Pelabuhan Nusantara
+Jembatan Teluk Kendari,Awas,Pelabuhan Nusantara,1.5,3.0,1.5,0,Jembatan Teluk Kendari > Pelabuhan Nusantara
+Kel. Kendari Caddi / Kota Lama,Waspada,Pelabuhan Nusantara,1.1,2.2,1.1,0,Kel. Kendari Caddi / Kota Lama > Pelabuhan Nusantara
+Kel. Kendari Caddi / Kota Lama,Siaga,Pelabuhan Nusantara,1.1,2.2,1.1,0,Kel. Kendari Caddi / Kota Lama > Pelabuhan Nusantara
+Kel. Kendari Caddi / Kota Lama,Awas,Pelabuhan Nusantara,1.1,2.2,1.1,0,Kel. Kendari Caddi / Kota Lama > Pelabuhan Nusantara
+Kel. Sodohoa,Waspada,Lapangan Benu-Benua,1.4,2.8,1.4,0,Kel. Sodohoa > Lapangan Benu-Benua
+Kel. Sodohoa,Siaga,Lapangan Benu-Benua,1.4,2.8,1.4,0,Kel. Sodohoa > Lapangan Benu-Benua
+Kel. Sodohoa,Awas,Lapangan Benu-Benua,1.4,2.8,1.4,0,Kel. Sodohoa > Lapangan Benu-Benua
+Kel. Wawombalata,Waspada,Kantor Wali Kota Kendari,3.9,7.8,4.22,1,Kel. Wawombalata > Kel. Mandonga > Kantor Wali Kota Kendari
+Kel. Wawombalata,Siaga,Kantor Wali Kota Kendari,5.2,10.4,5.2,0,Kel. Wawombalata > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Kel. Wawombalata,Awas,Kantor Wali Kota Kendari,5.2,10.4,12.95,0,Kel. Wawombalata > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Kel. Mandonga,Waspada,Kantor Wali Kota Kendari,2.3,4.6,2.3,0,Kel. Mandonga > Kantor Wali Kota Kendari
+Kel. Mandonga,Siaga,Kantor Wali Kota Kendari,2.3,4.6,2.3,0,Kel. Mandonga > Kantor Wali Kota Kendari
+Kel. Mandonga,Awas,Kantor Wali Kota Kendari,2.3,4.6,2.3,0,Kel. Mandonga > Kantor Wali Kota Kendari
+Kel. Puuwatu,Waspada,Kantor Wali Kota Kendari,3.0,6.0,3.0,0,Kel. Puuwatu > Kantor Wali Kota Kendari
+Kel. Puuwatu,Siaga,Kantor Wali Kota Kendari,3.0,6.0,3.0,0,Kel. Puuwatu > Kantor Wali Kota Kendari
+Kel. Puuwatu,Awas,Kantor Wali Kota Kendari,3.0,6.0,3.0,0,Kel. Puuwatu > Kantor Wali Kota Kendari
+Jl. Bypass / MTQ Kendari,Waspada,Kantor Wali Kota Kendari,2.1,4.2,2.1,0,Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Jl. Bypass / MTQ Kendari,Siaga,Kantor Wali Kota Kendari,2.1,4.2,2.1,0,Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Jl. Bypass / MTQ Kendari,Awas,Kantor Wali Kota Kendari,2.1,4.2,2.1,0,Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Jl. Poros Anduonohu,Waspada,Kantor Wali Kota Kendari,6.0,12.0,6.0,0,Jl. Poros Anduonohu > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Jl. Poros Anduonohu,Siaga,Kantor Wali Kota Kendari,6.0,12.0,6.0,0,Jl. Poros Anduonohu > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari
+Jl. Poros Anduonohu,Awas,Kantor Wali Kota Kendari,6.0,12.0,6.0,0,Jl. Poros Anduonohu > Jl. Bypass / MTQ Kendari > Kantor Wali Kota Kendari

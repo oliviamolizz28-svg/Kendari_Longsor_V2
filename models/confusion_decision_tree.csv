@@ -1,0 +1,5 @@
+,pred_Aman,pred_Waspada,pred_Siaga,pred_Awas
+asli_Aman,751,0,0,0
+asli_Waspada,0,1398,0,0
+asli_Siaga,0,0,727,0
+asli_Awas,0,0,0,124
